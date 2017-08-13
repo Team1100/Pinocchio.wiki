@@ -13,7 +13,7 @@ Installing Eclipse:
 
 Installing the WPIlib plugin to Eclipse:
 
- 1. This is a _very_ complicated step; click this link for further instructions.
+ 1. This is a _very_ complicated step; [click this link for further instructions](https://github.com/Team1100/Pinocchio/wiki/Installing-the-WPIlib-Pulgin).
 
 ### Step Two: Git
 You should already know what Git is from Codecademy, if not, go back to the home page of this wiki. In order to use git to work on the robot as a team, follow these instructions.
