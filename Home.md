@@ -13,4 +13,4 @@ Sign up for the website, and pick and choose activities that match your skill le
 
 ## I can write Java, now what?
 
-Congratulations in making it this far! Most kids don't. Now that you have a good handle on Java and Git, you can begin to learn about WPIlib, the software that allows us to program the robot. Go to the page titled: "Intro to WPIlib".
+Congratulations in making it this far! Most kids don't. Now that you have a good handle on Java and Git, you now have get the software that we use to program. Go to the page titled: "Set UP".
