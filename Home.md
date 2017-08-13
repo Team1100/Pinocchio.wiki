@@ -13,4 +13,4 @@ Sign up for the website, and pick and choose activities that match your skill le
 
 ## I can write Java, now what?
 
-Congratulations in making it this far! Most kids don't. Now that you have a good handle on Java and Git, you now have get the software that we use to program. Go to the page titled: "Set UP".
+Congratulations in making it this far! Most kids don't. Now that you have a good handle on Java and Git, you now have get the software that we use to program. [Go to the page titled "Set Up"](https://github.com/Team1100/Pinocchio/wiki/Set-Up)
